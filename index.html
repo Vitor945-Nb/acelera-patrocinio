@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" as="script" fetchpriority="high" href="a/app-ef836768.js">
+<link rel="preload" as="script" fetchpriority="high" href="a/app-738009c9.js">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-italic-c58f9d53.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-normal-2c295d99.woff2">
 <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="a/c63-d78f1640.bin">
@@ -88,7 +88,7 @@ h3{font-size:1.25rem;font-weight:750;letter-spacing:-.015em;line-height:1.25}
 #c{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-6px}#c:active{cursor:grabbing}[data-etapa=garagem] #c{cursor:default}#c.mao{cursor:pointer!important}
 .reserva{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}.sem3d #c{display:none}
 .painel{max-height:100%;overflow:auto;scrollbar-width:thin;background:rgb(20 19 16/.94);padding:1.4rem 1.4rem 1rem;border-top:4px solid var(--l);display:flex;flex-direction:column;gap:1rem}
-.painel h2{font-size:1.75rem;margin-bottom:.8rem}.abas{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--n3);flex:none}.abas button{min-height:2.75rem;font-weight:650;color:var(--c);border-bottom:3px solid transparent}.abas button:hover{color:var(--b)}.abas [aria-selected=true]{color:var(--b);border-color:var(--l)}.corpo{height:23rem;overflow:auto;scrollbar-width:thin;padding:.25rem}
+.painel h2{font-size:1.75rem;margin-bottom:.8rem}.abas{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--n3);flex:none}.abas button{min-height:2.75rem;font-weight:650;color:var(--c);border-bottom:3px solid transparent}.abas button:hover{color:var(--b)}.abas [aria-selected=true]{color:var(--b);border-color:var(--l)}.corpo{height:23rem;overflow:auto;scrollbar-width:thin;padding:.25rem}
 .bloco{display:none;gap:.8rem;align-content:start}.bloco.on{display:grid}
 .seg{display:flex;background:#0a0a09;padding:3px;border-radius:var(--r)}.seg button{flex:1;min-height:2.6rem;padding:.3rem .8rem;border-radius:4px;font-size:.92rem;font-weight:600;color:var(--c);white-space:nowrap}#e-des button{padding-inline:.3rem}.seg button:hover:not([aria-pressed=true]){color:var(--b)}.seg button[aria-pressed=true]{background:var(--b);color:#12120f}.seg.mini button{min-height:2.2rem;font-size:.86rem;padding:.2rem .65rem}
 .linha{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.94rem;min-height:2.4rem}.linha>span,.linha>label{color:#dcdcd4;flex:none}.linha.col{flex-direction:column;align-items:stretch;gap:.4rem}
@@ -203,7 +203,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
 /* painéis por cima da garagem: orçamento e créditos */
 .folha{box-sizing:border-box;border:0;border-top:4px solid var(--l);color:var(--b);background:var(--n1);width:min(1120px,100vw - 3rem);max-width:none;max-height:calc(100vh - 3rem);max-height:calc(100svh - 3rem);margin:auto;padding:clamp(1.5rem,3vw,2.75rem);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}.folha::backdrop{background:rgb(4 5 6/.84)}.folha[open]{animation:sobe .35s cubic-bezier(.2,.8,.2,1)}
 .folha h2{font-size:clamp(1.9rem,3.4vw,3rem);padding-right:3.5rem}.fechar{position:sticky;top:0;float:right;z-index:2;width:2.75rem;height:2.75rem;margin:-.5rem -.5rem 0 0;border-radius:50%;background:var(--n3)}.fechar:before,.fechar:after{content:"";position:absolute;left:50%;top:50%;width:1.1rem;height:2px;background:var(--b);translate:-50% -50%;rotate:45deg}.fechar:after{rotate:-45deg}.fechar:hover{background:var(--b)}.fechar:hover:before,.fechar:hover:after{background:var(--n0)}
-.creditos{width:min(44rem,100vw - 3rem)}.creditos h2{font-size:1.75rem}.creditos p{margin-top:1rem;font-size:.95rem;color:var(--c)}.creditos a{text-decoration:underline;text-underline-offset:.2em}
+.creditos{width:min(44rem,100vw - 3rem)}.creditos h2{font-size:1.75rem}.creditos p{margin-top:1rem;font-size:.95rem;color:var(--c)}.creditos h3{margin-top:1.6rem;font-size:1.1rem}.creditos h3+p{margin-top:.35rem}.creditos details{margin-top:1rem;border-top:1px solid var(--n3);font-size:.9rem}.creditos summary{min-height:2.75rem;display:flex;align-items:center;cursor:pointer;font-weight:600}.creditos summary:before{content:"+";width:1.1rem;font-weight:800;color:var(--l)}.creditos details[open] summary:before{content:"–"}.creditos details p{margin-top:.2rem;font-size:.85rem}.creditos a{text-decoration:underline;text-underline-offset:.2em}
 .cred{position:absolute;z-index:3;right:var(--m);bottom:clamp(1.2rem,4vh,2.4rem);min-height:2.75rem;font-size:.85rem;color:var(--c)}.cred:hover{color:var(--b)}
 @media(max-width:899px),(max-height:520px) and (orientation:landscape){.folha{width:100vw;height:100vh;height:100svh;max-height:none;margin:0;padding:1.1rem max(1.1rem,env(safe-area-inset-right)) max(1.4rem,env(safe-area-inset-bottom)) max(1.1rem,env(safe-area-inset-left))}.cred{right:1.1rem;bottom:max(.6rem,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.folha[open]{animation:none}}
@@ -225,7 +225,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
     <p class="etiqueta" id="etiqueta" aria-hidden="true"><b></b><span></span></p>
     <button class="fora-c" id="fora-c" hidden><b></b><i></i></button>
 
-    <nav class="etapas" id="etapas" aria-label="Etapas"><button class="volta" data-ir="garagem">Garagem</button><ol><li><button data-ir="carro">Carro</button></li><li><button data-ir="marca">Marca</button></li><li><button data-ir="pista">Pista</button></li><li><button data-ir="locais">Locais</button></li><li><button data-ir="equip">Macacões</button></li></ol></nav>
+    <nav class="etapas" id="etapas" aria-label="Etapas"><button class="volta" data-ir="garagem">Garagem</button><ol><li><button data-ir="carro">Carro</button></li><li><button data-ir="marca">Marca</button></li><li><button data-ir="equip">Macacões</button></li><li><button data-ir="pista">Pista</button></li></ol></nav>
 
     <section class="entrada" data-tela="garagem" aria-labelledby="t-abre"><h1 id="t-abre">Escolha o seu carro</h1><p id="dica-g">Clique em um deles para chegar perto.</p><button class="lk" data-ir="equip">Ver os macacões</button></section>
     <button class="cred" data-tela="garagem" data-abre="creditos">Créditos</button>
@@ -240,7 +240,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
       <div class="painel">
         <div class="painel-topo"><h2 id="t-studio">Sua marca no carro</h2>
           <div class="seg" role="group" aria-label="Pintura"><button data-modo="original" aria-pressed="false">Original</button><button data-modo="cliente" aria-pressed="true">Com a sua marca</button></div></div>
-        <div class="abas" role="tablist" aria-label="Opções"><button role="tab" id="ab-locais" aria-controls="p-locais" aria-selected="false" hidden>Locais de adesivo</button><button role="tab" id="ab-logo" aria-controls="p-logo" aria-selected="true">Logo</button><button role="tab" id="ab-cor" aria-controls="p-cor" aria-selected="false">Cores</button><button role="tab" id="ab-carro" aria-controls="p-carro" aria-selected="false">Carro</button></div>
+        <div class="abas" role="tablist" aria-label="Opções"><button role="tab" id="ab-logo" aria-controls="p-logo" aria-selected="true">Logo</button><button role="tab" id="ab-cor" aria-controls="p-cor" aria-selected="false">Cores</button><button role="tab" id="ab-locais" aria-controls="p-locais" aria-selected="false">Locais</button><button role="tab" id="ab-carro" aria-controls="p-carro" aria-selected="false">Carro</button></div>
         <div class="corpo">
           <div class="bloco on" id="p-logo" role="tabpanel" aria-labelledby="ab-logo">
             <label class="solta" id="solta"><input type="file" id="arq" accept="image/png,image/jpeg,image/svg+xml,image/webp"><span id="solta-t"><b>Enviar a logo</b><small>PNG, JPG ou SVG. Fica só no seu aparelho.</small></span><canvas id="mini" width="240" height="96" hidden></canvas></label>
@@ -248,7 +248,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
             <div class="linha" id="linha-tinta"><span>Cor da logo</span><div class="seg mini" role="group" aria-label="Cor da logo"><button data-tinta="original" id="tinta-o" aria-pressed="false">Original</button><button data-tinta="#ffffff" aria-pressed="false">Branca</button><button data-tinta="#0d0d0c" aria-pressed="false">Preta</button></div></div>
             <p class="dica" id="dica" hidden></p>
             <label class="linha chk" id="linha-fundo" hidden><span>Tirar o fundo da logo</span><input type="checkbox" id="fundo" checked></label>
-            <div class="linha"><label for="tam">Tamanho</label><input id="tam" type="range" min=".6" max="1.65" step=".01" value="1"></div>
+            <div class="linha" id="linha-tam"><label for="tam">Tamanho</label><input id="tam" type="range" min=".6" max="1.65" step=".01" value="1"></div>
             <button class="lk" id="tirar" hidden>Remover logo</button>
           </div>
           <div class="bloco" id="p-cor" role="tabpanel" aria-labelledby="ab-cor">
@@ -271,7 +271,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
             </div><p class="nota-l">Medidas calculadas com as dimensões de fábrica de cada carro; as do aerofólio são aproximadas. Confirme no carro antes de imprimir.</p><p class="nota-l">Valores de referência por edição.</p></div>
           <div class="bloco" id="p-carro" role="tabpanel" aria-labelledby="ab-carro"><div class="carros" id="carros"></div></div>
         </div>
-        <div class="painel-fim"><p id="soma" aria-live="polite"></p><button class="bt" id="ver-orc" data-abre="orcamento">Ver orçamento</button><button class="bt" id="p-pista" data-ir="pista">Ver na pista</button><button class="lk" id="salvar">Salvar imagem</button></div>
+        <div class="painel-fim"><p id="soma" aria-live="polite"></p><button class="bt" id="ver-orc" data-abre="orcamento">Ver orçamento</button><button class="bt" id="p-ir" data-ir="locais">Escolher os locais</button><button class="lk" id="salvar">Salvar imagem</button></div>
         <p class="nota">Simulação em 3D. O carro e a arte final são definidos com a equipe.</p>
       </div>
     </section>
@@ -288,7 +288,7 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
       <p class="c-vel" aria-hidden="true"><b id="kmh">0</b> km/h</p>
       <div class="c-fim"><h2 id="c-tit"></h2><p id="c-txt"></p></div>
       <p class="c-dica" id="c-dica" role="status"></p>
-      <div class="acoes"><button class="bt" id="pedal">Alinhar no grid</button><button class="bt" id="c-locais" data-ir="locais">Escolher os locais da marca</button><button class="lk" id="c-foto">Salvar foto</button></div>
+      <div class="acoes"><button class="bt" id="pedal">Alinhar no grid</button><button class="bt" id="c-locais" data-fim>Escolher os locais da marca</button><button class="lk" id="c-foto">Salvar foto</button></div>
     </section>
     <div class="flash" id="flash" aria-hidden="true"></div>
     <div class="veu" id="veu"><div><p>Abrindo a garagem…</p><div class="luzes" id="luzes" aria-hidden="true"></div></div></div>
@@ -303,9 +303,9 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
         <div class="acoes"><a class="bt" data-envia href="https://wa.me/message/YNWDNTEUBAUMN1" target="_blank" rel="noopener">Enviar orçamento</a><button class="lk" data-orcimg>Salvar em imagem</button></div><p class="nota-m">O botão copia o orçamento e abre o WhatsApp. É só colar na conversa e enviar.</p></div></div>
 </dialog>
 <dialog class="folha creditos" id="creditos" aria-labelledby="t-cred"><button class="fechar" data-fecha aria-label="Fechar os créditos"></button>
-  <h2 id="t-cred">Créditos</h2><p>Realização FIXX CAPITAL × ACELERA. <a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram</a> e <a href="https://aceleraconexoes.online/" rel="noopener" target="_blank">aceleraconexoes.online</a>.</p><p>Modelos 3D: Mercedes C200, <a href="https://sketchfab.com/3d-models/mercedes-benz-c250-w204-d826378496a34913808c0e07de798135" rel="noopener" target="_blank">Mercedes-Benz C250 W204</a>, de Nieve5677; Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p>
+  <h2 id="t-cred">Créditos</h2><h3>Site</h3><p>Desenvolvido por Acelera Conexões.</p><p><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram @aceleraconexoes</a></p><h3>Modelos 3D</h3><p>Adaptados e personalizados pelo desenvolvedor da Acelera Conexões.</p><details><summary>Autores originais e licenças</summary><p>Mercedes C200, <a href="https://sketchfab.com/3d-models/mercedes-benz-c250-w204-d826378496a34913808c0e07de798135" rel="noopener" target="_blank">Mercedes-Benz C250 W204</a>, de Nieve5677; Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></details>
 </dialog>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script id="app" src="a/app-ef836768.js"></script>
+<script id="app" src="a/app-738009c9.js"></script>
 </body>
 </html>
