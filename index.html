@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" as="script" fetchpriority="high" href="a/app-c74e0536.js">
+<link rel="preload" as="script" fetchpriority="high" href="a/app-fff894bd.js">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-italic-c58f9d53.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-normal-2c295d99.woff2">
 <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="a/c63-d78f1640.bin">
@@ -87,7 +87,7 @@ h3{font-size:1.25rem;font-weight:750;letter-spacing:-.015em;line-height:1.25}
 .acoes{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;align-items:center}
 
 .topo{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:2rem;padding:.9rem clamp(1rem,3vw,2.5rem);transition:background .25s}
-.topo.cheio{background:var(--n1)}.marca{margin-right:auto}.topo nav{display:flex;gap:1.75rem}.topo nav a{text-decoration:none;font-weight:550;font-size:.95rem;padding:.6rem 0}.topo nav a:hover{color:var(--l)}
+.topo.cheio{background:var(--n1)}.marca{margin-right:auto}.topo:not(.cheio) .marca{position:relative}.topo:not(.cheio) .marca::before{content:"";position:absolute;inset:-70% -32%;z-index:-1;background:radial-gradient(closest-side,rgb(4 5 6/.86),rgb(4 5 6/.6) 45%,transparent);pointer-events:none}.topo nav{display:flex;gap:1.75rem}.topo nav a{text-decoration:none;font-weight:550;font-size:.95rem;padding:.6rem 0}.topo nav a:hover{color:var(--l)}
 
 #c{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-6px}#c:active{cursor:grabbing}[data-etapa=garagem] #c{cursor:default}#c.mao{cursor:pointer!important}
 .reserva{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}.sem3d #c{display:none}
@@ -201,7 +201,7 @@ html:not(.aberta) .entrada{opacity:0}.entrada{position:absolute;inset:auto 0 cla
 .setas{display:flex;gap:.3rem}.setas button{min-width:2.4rem;height:2.4rem;border-radius:4px;background:#0a0a09;display:grid;place-items:center;font-size:.86rem;font-weight:600}.setas button:hover{background:#34332e}.setas button:disabled{color:#7b7a72;background:#0a0a09}.setas #a-centro{padding:0 .7rem}.setas [data-mov]:before{content:"";width:.55rem;height:.55rem;border:solid;border-width:2px 0 0 2px;transform:translateX(.12rem) rotate(-45deg)}.setas [data-mov="0,1"]:before{transform:translateY(.12rem) rotate(45deg)}.setas [data-mov="0,-1"]:before{transform:translateY(-.12rem) rotate(225deg)}.setas [data-mov="1,0"]:before{transform:translateX(-.12rem) rotate(135deg)}
 .ativo details{font-size:.94rem}.ativo summary{min-height:2.4rem;display:flex;align-items:center;cursor:pointer;color:#dcdcd4;font-weight:600}.ativo summary:before{content:"+";width:1.1rem;font-weight:800;color:var(--l)}.ativo details[open] summary:before{content:"–"}
 
-/* ---- esgotado e modo ADM */
+/* ---- esgotado */
 .f-cheio{margin:-.6rem 0 1.1rem;font-size:1.02rem;line-height:1.4;color:#dcdcd4}.f-cheio b{color:var(--l);font-weight:800}
 .carros button{position:relative}.carros em{position:absolute;left:0;top:.4rem;background:#f3f3ee;color:#12120f;font-style:normal;font-weight:750;font-size:.78rem;padding:.15rem .5rem}
 .preso .am{width:1.6rem;height:1.6rem;border-radius:50%}.nota-m{font-size:.9rem}
@@ -365,6 +365,6 @@ html:not(.aberta):not(.sem3d) :is([data-tela],.vistas,.etapas){visibility:hidden
 </main>
 <footer><div class="cx"><img src="a/logo-1279e78b.png" alt="Acelera Conexões" width="146" height="29" loading="lazy"><span>Realização FIXX CAPITAL × ACELERA</span><span><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram</a> <a href="https://aceleraconexoes.online/" rel="noopener" target="_blank">aceleraconexoes.online</a></span><p class="creditos">Modelos 3D: Mercedes C200, <a href="https://sketchfab.com/3d-models/mercedes-benz-c250-w204-d826378496a34913808c0e07de798135" rel="noopener" target="_blank">Mercedes-Benz C250 W204</a>, de Nieve5677; Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></div></footer>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script id="app" src="a/app-c74e0536.js"></script>
+<script id="app" src="a/app-fff894bd.js"></script>
 </body>
 </html>
