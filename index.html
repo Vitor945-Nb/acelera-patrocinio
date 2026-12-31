@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" as="script" fetchpriority="high" href="a/app-8c34a66a.js">
+<link rel="preload" as="script" fetchpriority="high" href="a/app-1fe2aa08.js">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-italic-c58f9d53.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-normal-2c295d99.woff2">
 <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="a/c63-385e39d8.bin">
@@ -65,8 +65,8 @@
 <meta name="theme-color" content="#060707">
 <script>
 // CONTATO: escreva o WhatsApp com 55 + DDD + número, só dígitos. Vazio = o botão abre o Instagram.
-// O botão Enviar orçamento tem link próprio (data-envia, no painel do orçamento). Link wa.me/message não aceita texto pronto, por isso o orçamento vai copiado.
-window.CONTATO = { whatsapp: '', instagram: 'https://www.instagram.com/aceleraconexoes/', site: 'https://aceleraconexoes.online/' };
+// projetos: WhatsApp da equipe que recebe os projetos e orçamentos, já com a mensagem escrita. É o mesmo do link wa.me/message/YNWDNTEUBAUMN1, que não aceita texto pronto.
+window.CONTATO = { whatsapp: '', projetos: '554791788029', instagram: 'https://www.instagram.com/aceleraconexoes/', site: 'https://aceleraconexoes.online/' };
 </script>
 <style>@font-face{font-family:"Inter Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url(a/inter-latin-opsz-normal-2c295d99.woff2) format("woff2")}@font-face{font-family:"Inter Variable";font-style:italic;font-weight:100 900;font-display:swap;src:url(a/inter-latin-opsz-italic-c58f9d53.woff2) format("woff2")}:root{--n0:#060707;--n1:#141310;--n2:#1f1e1b;--n3:#34332e;--b:#f3f3ee;--c:#b9b9b0;--l:#c2db5e;--r:6px;color-scheme:dark}
 *{box-sizing:border-box;margin:0}[hidden]{display:none!important}
@@ -207,6 +207,19 @@ html:not(.sem3d),html:not(.sem3d) body{overflow:hidden;overscroll-behavior:none}
 .cred{position:absolute;z-index:3;right:var(--m);bottom:clamp(1.2rem,4vh,2.4rem);min-height:2.75rem;font-size:.85rem;color:var(--c)}.cred:hover{color:var(--b)}
 @media(max-width:899px),(max-height:520px) and (orientation:landscape){.folha{width:100vw;height:100vh;height:100svh;max-height:none;margin:0;padding:1.1rem max(1.1rem,env(safe-area-inset-right)) max(1.4rem,env(safe-area-inset-bottom)) max(1.1rem,env(safe-area-inset-left))}.cred{right:1.1rem;bottom:max(.6rem,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.folha[open]{animation:none}}
+/* página do cliente: o carro dele em 3D e, ao lado, o que ele pediu */
+html:not(.visita) .proj,.sem3d .proj,.visita:not(.sem3d) :is(.ficha,.etapas,.entrada,.cred,.vagas,.etiqueta){display:none}
+.proj{position:absolute;z-index:3;left:var(--m);top:5.2rem;bottom:1.5rem;width:min(25rem,33vw);display:flex;flex-direction:column;justify-content:flex-end;gap:1rem;transition-delay:.5s}
+.proj h1{font-size:clamp(2.6rem,4.8vw,5rem);line-height:.9;overflow-wrap:anywhere}.proj h1.longo{font-size:clamp(1.7rem,2.7vw,2.8rem);line-height:.98}#j-res{margin-top:.7rem;font-size:1.08rem;color:#e2e2db}
+.j-carros{display:flex;flex-wrap:wrap;gap:.45rem}.j-carros[hidden]{display:none}.j-carros button{min-height:2.75rem;padding:.3rem .95rem;border-radius:var(--r);background:rgb(16 16 15/.86);color:var(--c);font-weight:600;font-size:.94rem;white-space:nowrap}.j-carros button:hover:not([aria-pressed=true]){background:#2a2925}.j-carros [aria-pressed=true]{background:var(--b);color:#12120f}
+.j-corpo{min-height:5rem;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;border-top:1px solid rgb(255 255 255/.22)}.j-corpo ul{list-style:none;padding:0}.j-corpo li{border-bottom:1px solid rgb(255 255 255/.13)}.j-corpo li button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;width:100%;min-height:3.2rem;padding:.5rem .35rem;text-align:left;font-weight:600;line-height:1.3;transition:background .15s}.j-corpo li button:hover{background:rgb(255 255 255/.09)}.j-corpo small{display:block;color:#bdbdb4;font-weight:450;font-size:.88rem}.j-corpo strong{font-variant-numeric:tabular-nums;white-space:nowrap}.j-corpo em{display:block;font-style:normal;font-weight:650;font-size:.88rem;color:#ffb27a}
+.proj .ideia{margin:.9rem 0 .2rem;background:rgb(31 30 27/.9)}.proj .ideia h2{font:750 1rem/1.3 "Inter Variable",sans-serif;text-transform:none;letter-spacing:-.01em;margin-bottom:.25rem}
+.j-tot{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}.j-tot b{font:italic 900 clamp(1.9rem,2.9vw,2.8rem)/1.1 "Inter Variable",sans-serif;letter-spacing:-.04em;color:var(--l);font-variant-numeric:tabular-nums;white-space:nowrap}.j-est{font-size:.92rem;line-height:1.4;color:var(--c);margin:.3rem 0 .9rem}.proj .bt{padding-inline:1.4rem;white-space:nowrap}
+.visita[data-etapa=carro] .sombra{background:linear-gradient(90deg,rgb(5 6 6/.93) 12%,rgb(5 6 6/.62) 30%,rgb(5 6 6/0) 52%)}
+@media(max-width:899px){.visita .topo .marca{opacity:1!important;pointer-events:auto!important}.proj{left:0;right:0;top:auto;bottom:0;width:auto;height:51vh;height:51svh;justify-content:flex-start;gap:.7rem;padding:1rem 1.1rem max(.8rem,env(safe-area-inset-bottom));background:var(--n1);border-top:4px solid var(--l)}.proj h1{font-size:2.1rem}.proj h1.longo{font-size:1.45rem}#j-res{margin-top:.3rem;font-size:.98rem}.j-corpo{flex:1}.j-carros{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -1.1rem;padding:.1rem 1.1rem;flex:none}.j-carros button{flex:none}.j-tot b{font-size:1.75rem}.j-est{margin:.1rem 0 .6rem;font-size:.88rem}.proj .acoes{gap:.4rem 1.1rem;flex-wrap:nowrap}.proj .bt{min-height:3rem;padding-inline:1rem;font-size:.95rem;flex:1}.proj .lk{font-size:.95rem;white-space:nowrap}
+  .visita[data-etapa=carro] .sombra{background:none}.visita[data-etapa=carro] .vistas{display:flex}}
+@media(max-height:520px) and (orientation:landscape){.proj{left:0;right:auto;top:0;bottom:0;height:auto;width:46%;gap:.35rem;padding:2.9rem .9rem .5rem var(--sl);border-top:0;border-right:4px solid var(--l)}.proj h1,.proj h1.longo{font-size:1.35rem}#j-res{margin-top:.1rem;font-size:.88rem}.j-tot b{font-size:1.3rem}.j-est{display:none}.proj .bt{min-height:2.6rem}.j-corpo{min-height:3rem}.visita[data-etapa=carro] .vistas{display:flex;left:73%;bottom:.4rem}}
+@media(prefers-reduced-motion:reduce){.proj{transition-delay:0s!important}}
 /* reserva ao vivo: sem o servidor, o painel fica como sempre foi, só com o WhatsApp */
 html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .so-feito,.orc.pedindo #r-acoes,.orc.pedindo #r-nota{display:none}
 .quem{display:grid;gap:.35rem;margin-top:1.4rem;border-top:1px solid var(--n3);padding-top:1.1rem}.quem[hidden]{display:none}.quem h3{font-size:1.1rem;margin-bottom:.2rem}.quem label{font-size:.92rem;font-weight:600;color:#dcdcd4;margin-top:.45rem}.quem :is(input,textarea){width:100%;max-width:none;min-height:3rem;box-sizing:border-box;background:#0a0a09;border:1px solid #5b5a52;border-radius:var(--r);padding:.5rem .75rem;font-size:1rem}.quem :is(input,textarea)[aria-invalid=true]{border-color:#ff8a80}.quem .acoes{margin-top:1rem}.quem .bt{margin:0}.quem .bt[aria-busy=true]{opacity:.6}.r-erro{color:#ff9c93;font-weight:600;font-size:.95rem;margin-top:.6rem}
@@ -225,6 +238,22 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
 .adm-r blockquote{margin:.4rem 0;padding:.5rem .7rem;background:#e6e6df;white-space:pre-line;overflow-wrap:anywhere}.adm-r a.bot{display:inline-flex;align-items:center;min-height:2.75rem;margin-right:1rem;font-weight:700}.adm-r button[aria-busy=true]{opacity:.55}.adm-p .adm-p{border-bottom:0}.adm-ab{background:var(--l);padding:.6rem .8rem;width:100%}.adm-ab button{min-height:2.75rem;text-decoration:underline;text-underline-offset:3px;font-weight:700;color:#12120f}
 .adm-d{background:#f3f3ee;color:#12120f}.adm-d h2{color:#12120f}.adm-d .fechar{background:#dcdcd4}.adm-d .fechar:before,.adm-d .fechar:after{background:#12120f}.adm-d .duas{align-items:start}.adm-d .adm-p{border-bottom:0}.adm-b{position:fixed;top:1rem;right:clamp(1.1rem,3vw,2.5rem);z-index:6;margin:0}.adm-d :is(a,button):focus-visible{outline-color:#12120f}.adm-b b{margin-left:.5rem;background:#12120f;color:#fff;border-radius:1rem;padding:.05rem .55rem;font-style:normal}@media(max-width:899px){.adm-b{top:auto;bottom:4.2rem;right:1rem}html[data-etapa]:not([data-etapa=garagem]) .adm-b{display:none}}
 .adm-d .adm-r p,.adm-d .adm-p>p{color:#12120f}.adm-r button{padding:0}.adm-d h2{margin-bottom:1.2rem}.adm .continua{display:none}
+/* a estampa em centímetros: campos no editor e cotas em cima do carro */
+.medida{background:var(--n1);border-radius:var(--r);padding:.35rem .75rem .65rem}.medida .linha{gap:.8rem}.medida input[type=range]{flex:1;width:auto;min-width:0}
+.m-cm{display:grid;grid-template-columns:1fr 1fr;gap:.2rem .6rem}.m-cm label{font-size:.88rem;color:var(--c)}.m-n{display:flex;align-items:center;background:#0a0a09;border:1px solid #5b5a52;border-radius:var(--r);min-width:0}.m-n:focus-within{border-color:var(--l)}.m-n button{flex:none;width:2.1rem;height:2.7rem;font-size:1.25rem;font-weight:700;color:#dcdcd4}.m-n button:hover{color:var(--l)}.m-n button:disabled{color:#66655d}
+.m-n input[type=text]{flex:1.7;width:0;min-width:0;max-width:none;border:0;background:none;padding:0;text-align:right;font-weight:800;font-size:1.12rem;font-variant-numeric:tabular-nums;min-height:2.6rem;outline:0}.m-n i{flex:1;font-style:normal;padding-left:.25rem;color:#b9b9b0;font-size:.92rem}.ativo.tem .medida{order:-1}#lista-l small.est{white-space:nowrap}.m-cabe{margin-top:.5rem;font-size:.88rem;line-height:1.4;color:var(--c)}
+.cotas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:hidden}.cota{opacity:0;transition:opacity .16s}.cota.on{opacity:1}.cota path{fill:none;stroke-linecap:round;stroke-linejoin:round}.c-s{stroke:rgb(8 9 9/.62);stroke-width:5}.c-l{stroke:#fff;stroke-width:1.8}.placa rect{fill:#f3f3ee}.placa text{font:800 13px "Inter Variable",sans-serif;fill:#12120f;font-variant-numeric:tabular-nums}
+.sem3d .cotas,html:not(.visita) .v-med{display:none}.v-med{display:flex;border-left:1px solid var(--n3);margin-left:.25rem;padding-left:.25rem}
+.j-corpo small.est{color:var(--b);font-weight:700;font-size:.95rem}.j-corpo .folga{display:none}.j-corpo [aria-pressed=true] .folga{display:block}.j-corpo li button[aria-pressed=true]{background:rgb(255 255 255/.12)}
+/* página do cliente: a barra de vistas fica no meio do que sobra, e o conteúdo não rola por baixo da tela */
+.palco{overflow:clip}
+@media(max-width:899px){.visita[data-etapa=carro] .vistas{left:50%;right:auto;translate:-50% 0;bottom:calc(56svh + .5rem)}.proj{height:56svh;gap:.5rem;padding-top:.8rem}.proj h1{font-size:1.8rem}.proj h1.longo{font-size:1.4rem}.j-tot b{font-size:1.5rem}.j-est{margin:0 0 .5rem}.visita .vistas button{padding:.2rem .62rem}}
+@media(max-height:520px) and (orientation:landscape){.visita[data-etapa=carro] .vistas{left:73%;right:auto;translate:-50% 0;bottom:.4rem}.visita .vistas button{padding:.2rem .6rem}.proj{height:auto;padding-top:3.5rem}.proj h1,.proj h1.longo{font-size:1.35rem}.j-tot b{font-size:1.3rem}}
+@media(max-width:380px){.visita .vistas button{padding:.2rem .45rem;font-size:.84rem}}
+
+/* a logo sendo recortada */
+.solta.lendo{border-color:var(--l);cursor:progress}.solta.lendo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--l);transform-origin:left;animation:lendo 1.6s cubic-bezier(.3,0,.2,1) infinite}@keyframes lendo{0%{transform:scaleX(0)}70%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.solta.lendo::after{animation:none}}
 </style>
 </head>
 <body>
@@ -241,7 +270,7 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
     <div class="sombra" aria-hidden="true"></div>
     <div class="vagas" id="vagas" role="group" aria-label="Escolha o carro"></div>
     <p class="etiqueta" id="etiqueta" aria-hidden="true"><b></b><span></span></p>
-    <button class="fora-c" id="fora-c" hidden><b></b><i></i></button>
+    <svg class="cotas" id="cotas" aria-hidden="true"></svg><button class="fora-c" id="fora-c" hidden><b></b><i></i></button>
 
     <nav class="etapas" id="etapas" aria-label="Etapas"><button class="volta" data-ir="garagem">Garagem</button><ol><li><button data-ir="carro">Carro</button></li><li><button data-ir="marca">Marca</button></li><li><button data-ir="equip">Macacões</button></li><li><button data-ir="pista">Pista</button></li></ol></nav>
 
@@ -250,9 +279,15 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
 
     <section class="ficha" data-tela="carro" aria-live="polite"><p class="f-num" id="f-num"></p><h2 id="f-nome"></h2><p class="f-cheio" id="f-cheio" hidden><b>Esgotado.</b> Todos os espaços deste carro já têm dono.</p><dl id="f-dados"></dl><div class="acoes"><button class="bt" id="f-ir" data-ir="marca">Colocar minha marca</button><button class="lk" data-ir="garagem">Trocar de carro</button></div></section>
 
+    <section class="proj" data-tela="carro" aria-labelledby="j-nome"><div class="j-topo"><h1 id="j-nome"></h1><p id="j-res"></p></div>
+      <div class="j-carros" id="j-carros" role="group" aria-label="Carros do projeto"></div>
+      <div class="j-corpo" tabindex="-1"><ul id="j-l"></ul><div class="ideia" id="j-ideia" hidden><h2>O que o cliente pediu</h2><p></p></div></div>
+      <div class="j-fim"><p class="j-tot"><span>Total</span><b id="j-t"></b></p><p class="j-est" id="j-est"></p><div class="acoes"><button class="bt" data-pdf>Baixar a ficha em PDF</button><button class="lk" data-logos>Baixar as logos</button></div></div></section>
+
     <div class="vistas" role="group" aria-label="Ver o carro de">
       <button data-vista="livre" aria-pressed="true">Inteiro</button><button data-vista="portas" aria-pressed="false">Portas</button><button data-vista="capo" aria-pressed="false">Capô</button><button data-vista="traseira" aria-pressed="false">Traseira</button>
       <span class="zoom"><button data-zoom="1.18" aria-label="Afastar">−</button><button data-zoom=".84" aria-label="Aproximar">+</button></span>
+      <span class="v-med"><button data-medidas aria-pressed="true">Medidas</button></span>
     </div>
     <section class="studio" id="marca" data-tela="marca locais" aria-labelledby="t-studio">
       <div class="painel">
@@ -261,11 +296,12 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
         <div class="abas" role="tablist" aria-label="Opções"><button role="tab" id="ab-logo" aria-controls="p-logo" aria-selected="true">Logo</button><button role="tab" id="ab-cor" aria-controls="p-cor" aria-selected="false">Cores</button><button role="tab" id="ab-locais" aria-controls="p-locais" aria-selected="false">Locais</button><button role="tab" id="ab-carro" aria-controls="p-carro" aria-selected="false">Carro</button></div>
         <div class="corpo">
           <div class="bloco on" id="p-logo" role="tabpanel" aria-labelledby="ab-logo">
-            <label class="solta" id="solta"><input type="file" id="arq" accept="image/png,image/jpeg,image/svg+xml,image/webp"><span id="solta-t"><b>Enviar a logo</b><small>PNG, JPG ou SVG. Só sai do seu aparelho se você enviar, reservar ou gerar o link.</small></span><canvas id="mini" width="240" height="96" hidden></canvas></label>
+            <label class="solta" id="solta"><input type="file" id="arq" accept="image/png,image/jpeg,image/svg+xml,image/webp"><span id="solta-t"><b>Enviar a logo</b><small>Pode ser JPG ou foto, com fundo mesmo: o site recorta. Só sai do seu aparelho se você enviar, reservar ou gerar o link.</small></span><canvas id="mini" width="240" height="96" hidden></canvas></label>
             <div class="linha" id="linha-nome"><label for="nome">Ou escreva o nome</label><input id="nome" type="text" maxlength="28" placeholder="Nome da empresa" autocomplete="organization"></div>
             <div class="linha" id="linha-tinta"><span>Cor da logo</span><div class="seg mini" role="group" aria-label="Cor da logo"><button data-tinta="original" id="tinta-o" aria-pressed="false">Original</button><button data-tinta="#ffffff" aria-pressed="false">Branca</button><button data-tinta="#0d0d0c" aria-pressed="false">Preta</button></div></div>
             <p class="dica" id="dica" hidden></p>
-            <label class="linha chk" id="linha-fundo" hidden><span>Tirar o fundo da logo</span><input type="checkbox" id="fundo" checked></label>
+            <label class="linha chk" id="linha-fundo" hidden><span>Recortar e melhorar a logo</span><input type="checkbox" id="fundo" checked></label>
+            <label class="linha chk" id="linha-miolo" hidden><span>Preencher a parte de dentro</span><input type="checkbox" id="miolo"></label>
             <div class="linha" id="linha-tam"><label for="tam">Tamanho</label><input id="tam" type="range" min=".6" max="1.65" step=".01" value="1"></div>
             <button class="lk" id="tirar" hidden>Remover logo</button>
           </div>
@@ -280,13 +316,18 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
               <div class="a-env"><label class="lk" for="a-arq" id="a-env">Enviar a logo</label><input type="file" id="a-arq" accept="image/png,image/jpeg,image/svg+xml,image/webp"><button class="lk" id="a-escreve">Escrever um nome</button></div>
               <button class="a-todos" id="a-todos" hidden>Aplicar esta logo em todos os espaços</button>
               <div class="linha"><label for="a-nome">Empresa</label><input id="a-nome" type="text" maxlength="28" placeholder="Nome da empresa" autocomplete="off"></div>
-              <div class="linha"><label for="a-tam">Tamanho</label><input id="a-tam" type="range" min=".4" max="1.25" step=".01" value="1"></div>
+              <div class="medida"><div class="linha"><label for="a-tam">Tamanho da estampa</label><input id="a-tam" type="range" min="2" max="100" step=".5" value="50"></div>
+                <div class="m-cm"><label for="a-larg">Largura</label><label for="a-alt">Altura</label>
+                  <span class="m-n"><button data-cm="-1" data-eixo="0" aria-label="Largura: 1 cm a menos">−</button><input id="a-larg" type="text" inputmode="decimal" maxlength="5" autocomplete="off"><i>cm</i><button data-cm="1" data-eixo="0" aria-label="Largura: 1 cm a mais">+</button></span>
+                  <span class="m-n"><button data-cm="-1" data-eixo="1" aria-label="Altura: 1 cm a menos">−</button><input id="a-alt" type="text" inputmode="decimal" maxlength="5" autocomplete="off"><i>cm</i><button data-cm="1" data-eixo="1" aria-label="Altura: 1 cm a mais">+</button></span></div>
+                <p class="m-cabe" id="a-cabe"></p></div>
               <div class="linha"><span>Lugar</span><div class="setas" role="group" aria-label="Mover a logo"><button data-mov="-1,0" aria-label="Para a esquerda"></button><button data-mov="0,1" aria-label="Para cima"></button><button data-mov="0,-1" aria-label="Para baixo"></button><button data-mov="1,0" aria-label="Para a direita"></button><button id="a-centro">Centralizar</button></div></div>
               <details><summary>Mais ajustes</summary>
                 <div class="linha"><span>Cor da logo</span><div class="seg mini" role="group" aria-label="Cor da logo deste espaço"><button data-atinta="auto">Automática</button><button data-atinta="#ffffff">Branca</button><button data-atinta="#0d0d0c">Preta</button></div></div>
-                <label class="linha chk" hidden><span>Tirar o fundo da logo</span><input type="checkbox" id="a-fundo" checked></label>
+                <label class="linha chk" hidden><span>Recortar e melhorar a logo</span><input type="checkbox" id="a-fundo" checked></label>
+                <label class="linha chk" hidden><span>Preencher a parte de dentro</span><input type="checkbox" id="a-miolo"></label>
                 <label class="linha chk" hidden><span>Uma logo só nas três partes</span><input type="checkbox" id="a-junta" checked></label></details>
-            </div><p class="nota-l">Medidas calculadas com as dimensões de fábrica de cada carro; as do aerofólio são aproximadas. Confirme no carro antes de imprimir.</p><p class="nota-l">Valores de referência por edição.</p></div>
+            </div><p class="nota-l">Os centímetros são medidos por cima da lataria, como uma fita métrica, na escala de fábrica de cada carro. Os do aerofólio são aproximados. Confirme no carro antes de imprimir.</p><p class="nota-l">Valores de referência por edição.</p></div>
           <div class="bloco" id="p-carro" role="tabpanel" aria-labelledby="ab-carro"><div class="carros" id="carros"></div></div>
         </div>
         <div class="painel-fim"><p id="soma" aria-live="polite"></p><button class="bt" id="ver-orc" data-abre="orcamento">Ver orçamento</button><button class="bt" id="p-ir" data-ir="locais">Escolher os locais</button><button class="lk" id="salvar">Salvar imagem</button></div>
@@ -309,7 +350,7 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
       <div class="acoes"><button class="bt" id="pedal">Alinhar no grid</button><button class="bt" id="c-locais" data-fim>Escolher os locais da marca</button><button class="lk" id="c-foto">Salvar foto</button></div>
     </section>
     <div class="flash" id="flash" aria-hidden="true"></div>
-    <div class="veu" id="veu"><div><p>Abrindo a garagem…</p><div class="luzes" id="luzes" aria-hidden="true"></div></div></div>
+    <div class="veu" id="veu"><div><p id="veu-t">Abrindo a garagem…</p><div class="luzes" id="luzes" aria-hidden="true"></div></div></div>
   </div>
 </div>
 </main>
@@ -319,8 +360,8 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
     <div id="orc-cheio" class="duas" hidden><div><div id="orc-l"></div><button class="lk so-pede" data-escolher>Escolher mais locais</button></div>
       <div class="orc-r"><canvas data-foto="livre" width="960" height="600"></canvas><small id="orc-c"></small><div class="orc-t"><span id="orc-n"></span><b id="orc-t"></b></div><p class="so-pede">Valores de referência por edição. A equipe confirma o valor final<span class="sem-vivo"> e se o local está livre</span>.</p>
         <form class="quem" id="reserva-f" hidden novalidate><h3 id="r-tit">Quem está reservando</h3><label for="r-emp">Empresa</label><input id="r-emp" type="text" maxlength="60" autocomplete="organization"><label for="r-nome">Seu nome</label><input id="r-nome" type="text" maxlength="60" autocomplete="name"><label for="r-fone">WhatsApp com DDD</label><input id="r-fone" type="tel" maxlength="20" inputmode="tel" autocomplete="tel-national" placeholder="(11) 90000-0000"><label for="r-ideia">Conte a sua ideia, se quiser</label><textarea id="r-ideia" rows="4" maxlength="1000" placeholder="Ex.: quero a logo maior na porta e o capô na cor da empresa."></textarea><p class="r-erro" id="r-erro" role="alert" hidden></p><div class="acoes"><button class="bt" id="r-vai">Confirmar reserva</button><button type="button" class="lk" id="r-volta">Voltar</button></div><p class="nota-m" id="r-aviso"></p></form>
-        <div class="acoes so-pede" id="r-acoes"><button class="bt com-vivo" id="r-abre">Reservar agora</button><button class="bt bt-v com-vivo" id="r-envia">Enviar para a equipe</button><a class="bt sem-vivo" data-envia href="https://wa.me/message/YNWDNTEUBAUMN1" target="_blank" rel="noopener">Enviar orçamento</a><button class="lk" data-orcimg>Salvar em imagem</button></div><p class="nota-m so-pede" id="r-nota"><span class="com-vivo">Reservar já deixa o espaço no nome da sua empresa. Enviar manda o projeto pronto para a equipe responder no seu WhatsApp, sem reservar. </span><span class="sem-vivo">O botão copia o orçamento e abre o WhatsApp. É só colar na conversa e enviar.</span></p><p class="r-status so-pede" id="r-status" role="status" hidden></p>
-        <div class="so-feito"><p id="r-feito"></p><div class="acoes"><a class="bt" data-envia href="https://wa.me/message/YNWDNTEUBAUMN1" target="_blank" rel="noopener">Avisar a equipe no WhatsApp</a><button class="lk" data-fecha>Voltar para o carro</button></div><p class="nota-m">O botão copia o resumo, com o link do projeto, e abre o WhatsApp. É só colar na conversa e enviar.</p></div>
+        <div class="acoes so-pede" id="r-acoes"><button class="bt com-vivo" id="r-abre">Reservar agora</button><button class="bt bt-v com-vivo" id="r-envia">Enviar para a equipe</button><a class="bt sem-vivo" data-envia href="https://wa.me/message/YNWDNTEUBAUMN1" target="_blank" rel="noopener">Enviar orçamento</a><button class="lk" data-orcimg>Salvar em imagem</button></div><p class="nota-m so-pede" id="r-nota"><span class="com-vivo">Reservar já deixa o espaço no nome da sua empresa. Enviar abre o WhatsApp com a sua mensagem e o seu projeto prontos, sem reservar.</span><span class="sem-vivo">O WhatsApp abre com o orçamento já escrito. É só apertar enviar.</span></p><p class="r-status so-pede" id="r-status" role="status" hidden></p>
+        <div class="so-feito"><p id="r-feito"></p><div class="acoes"><a class="bt" id="r-zap" data-envia href="https://wa.me/message/YNWDNTEUBAUMN1" target="_blank" rel="noopener">Avisar a equipe no WhatsApp</a><button class="lk" data-fecha>Voltar para o carro</button></div><p class="nota-m">A mensagem já vai escrita, com o seu nome e o seu projeto.</p></div>
         <div class="so-visita"><p id="p-estado"></p><div class="ideia" id="p-ideia" hidden><h3>O que o cliente pediu</h3><p></p></div><div class="acoes"><button class="bt" data-pdf>Baixar a ficha em PDF</button><button class="bt bt-v" data-logos>Baixar as logos</button></div><p class="nota-m">A ficha tem as fotos, a medida e o lugar de cada adesivo. Dá para girar e mexer no carro à vontade: nada muda no projeto do cliente.</p><button class="lk" data-sai>Montar outro projeto</button></div>
         <section class="guarda" id="guarda"><h3>Para não perder o projeto</h3><p class="nota-m sem-link">Ele fica guardado neste aparelho. <span class="com-vivo">Com o link, você abre e continua em qualquer outro.</span></p><p class="nota-m com-link">Este projeto tem um link só seu: ele abre em qualquer aparelho. Quem tiver o link também consegue mudar o projeto.</p><div class="acoes"><button class="lk sem-link com-vivo" data-link>Gerar o meu link</button><button class="lk com-link" data-copialink>Copiar o meu link</button><a class="lk com-link" id="g-zap" target="_blank" rel="noopener">Mandar para o meu WhatsApp</a><button class="lk" data-pdf>Baixar em PDF</button></div></section>
       </div></div></div>
@@ -330,6 +371,6 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
   <h2 id="t-cred">Créditos</h2><h3>Site</h3><p>Desenvolvido por Acelera Conexões.</p><p><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram @aceleraconexoes</a></p><h3>Modelos 3D</h3><p>Adaptados e personalizados pelo desenvolvedor da Acelera Conexões.</p><details><summary>Autores originais e licenças</summary><p>Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></details>
 </dialog>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script id="app" src="a/app-8c34a66a.js"></script>
+<script id="app" src="a/app-1fe2aa08.js"></script>
 </body>
 </html>
