@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" as="script" fetchpriority="high" href="a/app-1fe2aa08.js">
+<link rel="preload" as="script" fetchpriority="high" href="a/app-138feb6e.js">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-italic-c58f9d53.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-normal-2c295d99.woff2">
 <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="a/c63-385e39d8.bin">
@@ -124,7 +124,7 @@ input[type=range]{accent-color:var(--l);width:13rem;height:2.2rem}input[type=che
 .pista{position:relative;background:#050606}.palco{position:relative;height:100vh;height:100svh;overflow:hidden;--m:clamp(1.1rem,3vw,2.5rem)}
 .veu{position:absolute;inset:0;z-index:12;background:#050606;display:grid;place-items:center;text-align:center;color:var(--c);transition:opacity .9s;pointer-events:none}.veu.off{opacity:0}.veu.leve{transition-duration:.3s}
 .luzes{display:flex;justify-content:center;gap:.7rem;margin-top:1.1rem}.luzes i{width:2.2rem;height:4px;background:#24252a;transform:skewX(-20deg);transition:background .25s,box-shadow .25s}.luzes i.on{background:#fff;box-shadow:0 0 14px rgb(235 242 255/.75)}.leve .luzes{visibility:hidden}
-.sombra{position:absolute;inset:0;pointer-events:none;transition:opacity .8s;background:linear-gradient(0deg,rgb(5 6 6/.86),rgb(5 6 6/0) 34%)}[data-etapa=carro] .sombra,[data-etapa=equip] .sombra{background:linear-gradient(90deg,rgb(5 6 6/.82),rgb(5 6 6/0) 46%)}[data-etapa=marca] .sombra,[data-etapa=locais] .sombra{opacity:0}[data-etapa=pista] .sombra{background:linear-gradient(0deg,rgb(5 6 6/.80),rgb(5 6 6/0) 40%)}
+.sombra{position:absolute;inset:0;pointer-events:none;transition:opacity .8s;background:linear-gradient(0deg,rgb(5 6 6/.86),rgb(5 6 6/0) 34%)}[data-etapa=carro] .sombra,[data-etapa=equip] .sombra{background:linear-gradient(90deg,rgb(5 6 6/.82),rgb(5 6 6/0) 46%)}[data-etapa=marca] .sombra,[data-etapa=locais] .sombra{opacity:0}[data-etapa=pista] .sombra{background:linear-gradient(0deg,rgb(5 6 6/.52),rgb(5 6 6/.20) 16%,rgb(5 6 6/0) 32%)}
 [data-tela],.vistas,.etapas{transition:opacity .5s,translate .6s cubic-bezier(.2,.8,.2,1),visibility 0s}[data-tela][inert],.vistas[inert],.etapas[inert]{opacity:0;visibility:hidden;transition:opacity .22s,visibility 0s .22s}
 html:not(.aberta) .entrada{opacity:0}.entrada{position:absolute;inset:auto 0 clamp(1.6rem,5.5vh,3.4rem);text-align:center;padding-inline:1rem;pointer-events:none;transition-delay:.9s}.entrada[inert]{translate:0 1rem;transition-delay:0s}.entrada h1{font-size:clamp(2rem,4.1vw,3.9rem)}.entrada p{color:#d3d3cc;margin-top:.7rem}
 .vagas button{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -135,10 +135,10 @@ html:not(.aberta) .entrada{opacity:0}.entrada{position:absolute;inset:auto 0 cla
 .studio{position:absolute;z-index:3;right:clamp(1rem,2.5vw,2rem);top:4.6rem;bottom:1.4rem;width:400px;display:grid;align-items:center}.studio[inert]{translate:2rem 0}.painel>*{min-width:0}
 #soma,#ver-orc{display:none}.soma>*{display:none}.soma>#soma{display:block;flex:1;line-height:1.2}.soma>#ver-orc{display:inline-flex}#soma b{display:block;font-size:1.35rem;font-weight:850;font-variant-numeric:tabular-nums}#soma small{color:var(--c);font-size:.88rem}
 .corrida{position:absolute;z-index:3;inset:auto 0 clamp(1.6rem,6vh,3.6rem);display:flex;flex-direction:column;align-items:center;gap:.9rem;text-align:center;padding-inline:1.1rem;pointer-events:none}.corrida button{pointer-events:auto}.corrida .acoes{justify-content:center}
-.farol{display:flex;gap:.6rem;padding:.6rem .8rem;background:#0a0a0a;border-radius:var(--r)}.farol i{width:clamp(1.7rem,4vw,2.4rem);aspect-ratio:1;border-radius:50%;background:#2a0b09;transition:background .06s}.farol i.on{background:#ff2318;box-shadow:0 0 22px rgb(255 40 26/.8)}[data-hud=corre] .farol,[data-hud=fim] .farol{display:none}
-.c-vel{display:none;font-weight:700;font-size:1.05rem}.c-vel b{font:italic 900 clamp(4.2rem,11vw,9rem)/.82 "Inter Variable",sans-serif;letter-spacing:-.06em;font-variant-numeric:tabular-nums}[data-hud=corre] .c-vel{display:block}.c-dica{font-weight:600;min-height:1.6em;text-shadow:0 1px 10px rgb(0 0 0/.7)}[data-hud=corre] .c-dica,[data-hud=fim] .c-dica{display:none}
 .c-fim{display:none;max-width:44rem}[data-hud=fim] .c-fim{display:block;animation:sobe .7s cubic-bezier(.2,.8,.2,1)}.c-fim p{margin-top:.7rem;color:#e2e2db}.c-fim h2{overflow-wrap:anywhere}@keyframes sobe{from{opacity:0;translate:0 1.4rem}}
-#c-locais,#c-foto{display:none}[data-hud=fim] #c-locais,[data-hud=fim] #c-foto{display:inline-flex}[data-hud=corre] #pedal{display:none}[data-hud=fim] #pedal{order:2}[data-hud=fim] #c-foto{order:3}[data-hud=luzes] #pedal,[data-hud=vai] #pedal{min-width:min(22rem,80vw);min-height:4.4rem;font-size:1.35rem;touch-action:manipulation}[data-hud=luzes] #pedal{background:#d8d8d0}[data-hud=vai] #pedal{background:#fff;box-shadow:0 0 0 100vmax rgb(255 255 255/.05)}
+#c-locais,#c-foto{display:none}[data-hud=fim] #c-locais,[data-hud=fim] #c-foto{display:inline-flex}[data-hud=corre] #pedal{display:none}[data-hud=fim] #pedal{order:2}[data-hud=fim] #c-foto{order:3}[data-hud=pronto] #pedal{min-width:11rem;min-height:3.5rem;font-size:1.2rem}
+#c-pula,#c-sai{display:none}[data-hud=corre] #c-pula,[data-hud=corre] #c-sai{display:inline-flex}
+.clima{position:absolute;z-index:3;right:var(--m);bottom:clamp(1.6rem,6vh,3.6rem);display:flex;gap:.25rem;padding:4px;background:rgb(12 12 11/.88);border-radius:var(--r)}.clima button{min-height:2.75rem;padding:.3rem 1.05rem;border-radius:4px;font-weight:600;font-size:.95rem;color:var(--c)}.clima button:hover:not([aria-pressed=true]){color:var(--b)}.clima [aria-pressed=true]{background:var(--b);color:#12120f}
 .flash{position:absolute;inset:0;z-index:10;background:#fff4e2;opacity:0;pointer-events:none}
 [data-etapa] .topo .bt{visibility:hidden}.topo{pointer-events:none}.topo .marca{pointer-events:auto}
 /* sem 3D: escolhe pela foto */
@@ -154,13 +154,13 @@ html:not(.aberta) .entrada{opacity:0}.entrada{position:absolute;inset:auto 0 cla
 @media(max-height:520px) and (orientation:landscape){.entrada{bottom:.7rem}.entrada h1{font-size:1.5rem}.entrada p{margin-top:.2rem;font-size:.9rem}.etapas{top:.2rem;left:var(--sl);right:auto;width:46%;padding:0}.etapas .volta{font-size:0;min-width:2.75rem}[data-etapa=pista] .etapas{left:50%;translate:-50% 0}
   .ficha{left:var(--sl);right:auto;width:44%;bottom:.7rem}.f-num{font-size:2.4rem}.ficha h2{font-size:1.25rem;margin:.2rem 0 .5rem}.ficha dl{gap:.35rem 1rem;margin-bottom:.6rem}.ficha dd{font-size:1rem}.ficha dt{font-size:.76rem}[data-etapa=carro] .sombra{background:linear-gradient(90deg,rgb(5 6 6/.9) 20%,rgb(5 6 6/0) 60%)}
   .vistas,[data-etapa=marca] .vistas,[data-etapa=locais] .vistas{left:26%;translate:-50% 0;bottom:.4rem}[data-etapa=carro] .vistas{display:none}.vistas .zoom{display:none}.vistas button{padding:.2rem .7rem;font-size:.88rem}
-  .studio{left:auto;right:0;top:0;bottom:0;width:48%;display:block}.painel{height:100%}.corrida{bottom:.7rem;gap:.4rem}.c-vel b{font-size:3.6rem}.c-fim h2{font-size:1.5rem}.c-fim p{margin-top:.2rem;font-size:.92rem}[data-hud=luzes] #pedal,[data-hud=vai] #pedal{min-height:3.2rem}}
+  .studio{left:auto;right:0;top:0;bottom:0;width:48%;display:block}.painel{height:100%}.corrida{bottom:.7rem;gap:.4rem}.c-fim h2{font-size:1.5rem}.c-fim p{margin-top:.2rem;font-size:.92rem}}
 @media(prefers-reduced-motion:reduce){.c-fim{animation:none!important}.ficha,.entrada{transition-delay:0s!important}}
 #lista-l .am{width:1.7rem;height:1.7rem;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(255 255 255/.4)}#lista-l .pint{padding:.7rem .6rem .8rem;border-bottom:1px solid var(--n3)}#lista-l .pint .cor{display:block;width:1.9rem;min-height:0;height:1.9rem;padding:0;border:0}
-.palco:after{content:"";position:absolute;inset:0 0 auto;height:7.5rem;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgb(5 6 6/.88),rgb(5 6 6/.62) 42%,rgb(5 6 6/0));opacity:0;transition:opacity .6s}[data-etapa]:not([data-etapa=garagem]) .palco:after{opacity:1}
-.entrada .lk{pointer-events:auto;margin-top:.9rem}[data-hud=chega] .farol,[data-hud=chega] #pedal,[data-hud=chega] .c-dica{visibility:hidden}.fichas{display:flex;flex-wrap:wrap;gap:.45rem}.fichas button{min-height:2.75rem;padding:.3rem 1rem;border-radius:var(--r);background:#000;font-weight:600;font-size:.95rem;color:var(--c)}.fichas button[aria-pressed=true]{background:var(--b);color:#12120f}.arq-l{display:inline-block;cursor:pointer;margin:.1rem 0 .9rem}
-@media(max-width:899px){.etapas li button{font-size:.8rem}[data-etapa=equip] .etapas{background:none}.palco:after{height:5rem}}
-@media(max-height:520px) and (orientation:landscape){.entrada .lk{margin-top:.2rem}}
+.palco:after{content:"";position:absolute;inset:0 0 auto;height:7.5rem;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgb(5 6 6/.88),rgb(5 6 6/.62) 42%,rgb(5 6 6/0));opacity:0;transition:opacity .6s}[data-etapa]:not([data-etapa=garagem]) .palco:after{opacity:1}[data-etapa=pista] .palco:after{height:5.4rem;opacity:.72!important}
+.entrada .lk{pointer-events:auto;margin-top:.9rem}[data-hud=chega] #pedal{visibility:hidden}.fichas{display:flex;flex-wrap:wrap;gap:.45rem}.fichas button{min-height:2.75rem;padding:.3rem 1rem;border-radius:var(--r);background:#000;font-weight:600;font-size:.95rem;color:var(--c)}.fichas button[aria-pressed=true]{background:var(--b);color:#12120f}.arq-l{display:inline-block;cursor:pointer;margin:.1rem 0 .9rem}
+@media(max-width:899px){.clima{right:auto;left:50%;translate:-50% 0;bottom:auto;top:calc(4.2rem + env(safe-area-inset-top))}.clima button{padding:.2rem 1.2rem}.etapas li button{font-size:.8rem}[data-etapa=equip] .etapas{background:none}.palco:after{height:5rem}}
+@media(max-height:520px) and (orientation:landscape){.entrada .lk{margin-top:.2rem}.clima{left:auto;right:max(1rem,env(safe-area-inset-right));translate:0 0;top:auto;bottom:.7rem}}
 @media(max-width:899px){.ficha .bt{padding-inline:.7rem;white-space:nowrap;font-size:1rem}}
 @media(max-width:380px){.painel-fim{gap:.8rem}.painel-fim .bt{padding-inline:.5rem;font-size:.95rem;white-space:nowrap}.painel-fim .lk{font-size:.95rem}}
 .sem3d .palco{display:flex;flex-direction:column}.sem3d .entrada{order:-1}.sem3d .entrada .lk{display:none}
@@ -254,6 +254,9 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
 /* a logo sendo recortada */
 .solta.lendo{border-color:var(--l);cursor:progress}.solta.lendo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--l);transform-origin:left;animation:lendo 1.6s cubic-bezier(.3,0,.2,1) infinite}@keyframes lendo{0%{transform:scaleX(0)}70%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
 @media(prefers-reduced-motion:reduce){.solta.lendo::after{animation:none}}
+/* ---- volta: a tela é só do filme. Um toque ou uma tecla traz os controles por um instante */
+.filme .topo,.filme .etapas,.filme .corrida,.filme .clima,.filme .sombra,.filme .aviso,.filme .palco:after{opacity:0!important;visibility:hidden;transition:opacity .45s,visibility 0s .45s}.filme .palco,.filme #c{cursor:none}
+.filme.toque .corrida,.filme.toque .clima{opacity:1!important;visibility:visible;transition:opacity .18s}.filme.toque .palco,.filme.toque #c{cursor:default}
 </style>
 </head>
 <body>
@@ -342,13 +345,11 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
       <div class="v-ver" id="v-ver" role="group" aria-label="Ver o piloto de"><button data-vit="frente" aria-pressed="false">Frente</button><button data-vit="costas" aria-pressed="false">Costas</button><button data-vit="capacete" aria-pressed="false">Capacete</button></div>
       <div class="acoes"><button class="bt" data-contato="macacao">Quero o meu macacão</button><button class="lk" id="v-todos" hidden>Ver todos</button></div></section>
 
-    <section class="corrida" id="corrida" data-tela="pista" data-hud="pronto" aria-label="Largada">
-      <div class="farol" id="farol" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="c-vel" aria-hidden="true"><b id="kmh">0</b> km/h</p>
+    <section class="corrida" id="corrida" data-tela="pista" data-hud="pronto" aria-label="Pista">
       <div class="c-fim"><h2 id="c-tit"></h2><p id="c-txt"></p></div>
-      <p class="c-dica" id="c-dica" role="status"></p>
-      <div class="acoes"><button class="bt" id="pedal">Alinhar no grid</button><button class="bt" id="c-locais" data-fim>Escolher os locais da marca</button><button class="lk" id="c-foto">Salvar foto</button></div>
+      <div class="acoes"><button class="bt" id="pedal">Iniciar</button><button class="bt" id="c-pula">Pular para a chegada</button><button class="lk" id="c-sai">Sair</button><button class="bt" id="c-locais" data-fim>Escolher os locais da marca</button><button class="lk" id="c-foto">Salvar foto</button></div>
     </section>
+    <div class="clima" id="clima" data-tela="pista" role="group" aria-label="Clima em Interlagos"><button data-clima="sol" aria-pressed="true">Sol</button><button data-clima="chuva" aria-pressed="false">Chuva</button></div>
     <div class="flash" id="flash" aria-hidden="true"></div>
     <div class="veu" id="veu"><div><p id="veu-t">Abrindo a garagem…</p><div class="luzes" id="luzes" aria-hidden="true"></div></div></div>
   </div>
@@ -368,9 +369,9 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
   <section class="outros" id="g-outros" hidden><h3>Outros projetos neste aparelho</h3><ul></ul></section>
 </dialog>
 <dialog class="folha creditos" id="creditos" aria-labelledby="t-cred"><button class="fechar" data-fecha aria-label="Fechar os créditos"></button>
-  <h2 id="t-cred">Créditos</h2><h3>Site</h3><p>Desenvolvido por Acelera Conexões.</p><p><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram @aceleraconexoes</a></p><h3>Modelos 3D</h3><p>Adaptados e personalizados pelo desenvolvedor da Acelera Conexões.</p><details><summary>Autores originais e licenças</summary><p>Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></details>
+  <h2 id="t-cred">Créditos</h2><h3>Site</h3><p>Desenvolvido por Acelera Conexões.</p><p><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram @aceleraconexoes</a></p><h3>Modelos 3D</h3><p>Adaptados e personalizados pelo desenvolvedor da Acelera Conexões.</p><details><summary>Autores originais e licenças</summary><p>Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></details><h3>Pista</h3><p>O autódromo de Interlagos foi refeito a partir de mapas abertos.</p><details><summary>Fontes e licenças</summary><p>Traçado, prédios, lago e arquibancadas: © colaboradores do <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>, licença ODbL. Largura da pista: <a href="https://github.com/TUMFTM/racetrack-database" rel="noopener" target="_blank">racetrack-database</a>, da TUMFTM, licença LGPL-3.0. Relevo: missão SRTM, da NASA.</p></details>
 </dialog>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script id="app" src="a/app-1fe2aa08.js"></script>
+<script id="app" src="a/app-138feb6e.js"></script>
 </body>
 </html>
