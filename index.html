@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" as="script" fetchpriority="high" href="a/app-138feb6e.js">
+<link rel="preload" as="script" fetchpriority="high" href="a/app-31e7a0f0.js">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-italic-c58f9d53.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="a/inter-latin-opsz-normal-2c295d99.woff2">
 <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="a/c63-385e39d8.bin">
@@ -104,6 +104,8 @@ input[type=range]{accent-color:var(--l);width:13rem;height:2.2rem}input[type=che
 .orc .bt{margin-top:0}#orc-vazio .bt{margin-top:1.8rem}#orc-cheio{margin-top:2.4rem}#orc-l h3{font-size:1.25rem;margin:0 0 .5rem}#orc-l ul{list-style:none;padding:0;margin:0 0 1.8rem}#orc-l li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.4rem 1rem;align-items:center;border-top:1px solid var(--n3);padding:.55rem 0;font-weight:550}#orc-l small{display:block;color:#a3a299;font-weight:450;font-size:.88rem}#orc-l strong{font-variant-numeric:tabular-nums;white-space:nowrap}#orc-l button{min-height:2.75rem;padding:0 .3rem;color:var(--c);text-decoration:underline;text-underline-offset:.25em;font-size:.92rem}#orc-l button:hover{color:var(--b)}.orc-r{position:sticky;top:0}.orc-r canvas{width:100%;height:auto;background:var(--n0)}.orc-r small{color:var(--c)}.orc-t{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1.2rem}.orc-t b{font-size:clamp(2.1rem,3.8vw,3.2rem);font-weight:900;font-style:italic;letter-spacing:-.04em;color:var(--l);line-height:1.1;font-variant-numeric:tabular-nums}.orc-r>p{font-size:.92rem;color:var(--c);margin:.6rem 0 1.4rem}
 .duas{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,5vw,5rem);align-items:start}.duas p+p{margin-top:1rem;color:var(--c)}
 .aviso{position:fixed;left:50%;bottom:1.5rem;z-index:40;translate:-50% 1rem;opacity:0;pointer-events:none;background:var(--b);color:#12120f;font-weight:600;padding:.8rem 1.2rem;border-radius:var(--r);max-width:calc(100vw - 2rem);width:max-content;transition:opacity .2s,translate .2s}.aviso.on{opacity:1;translate:-50% 0}
+/* carro que se abre: o aviso e a barra de quanto falta */
+.rolo{position:absolute;z-index:3;right:var(--m);bottom:5.4rem;display:grid;gap:.5rem;min-width:13.5rem;min-height:2.75rem;padding:.6rem 1.05rem .7rem;border-radius:var(--r);background:rgb(12 12 11/.88);color:var(--b);font-weight:600;font-size:.95rem;text-align:left}.rolo:hover{background:#1f1e1b}.rolo i{display:block;height:3px;border-radius:2px;background:var(--n3);overflow:hidden}.rolo b{display:block;height:100%;background:var(--b);transform-origin:0 50%;transform:scaleX(0)}
 @media(min-width:900px) and (max-height:820px){.painel{gap:.7rem;padding-block:1rem .8rem}.corpo{height:min(23rem,100svh - 24rem)}}
 @media(max-width:899px){.cx{width:calc(100% - 2.25rem)}.topo{padding:.7rem 1.1rem}.marca img{width:122px;height:auto}.bt-p{min-height:2.75rem;padding-inline:1.1rem;font-size:.9rem}
   .topo .bt{visibility:hidden}
@@ -257,6 +259,10 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
 /* ---- volta: a tela é só do filme. Um toque ou uma tecla traz os controles por um instante */
 .filme .topo,.filme .etapas,.filme .corrida,.filme .clima,.filme .sombra,.filme .aviso,.filme .palco:after{opacity:0!important;visibility:hidden;transition:opacity .45s,visibility 0s .45s}.filme .palco,.filme #c{cursor:none}
 .filme.toque .corrida,.filme.toque .clima{opacity:1!important;visibility:visible;transition:opacity .18s}.filme.toque .palco,.filme.toque #c{cursor:default}
+
+@media(max-width:899px){.rolo{right:auto;left:50%;translate:-50% 0;bottom:calc(51svh + .7rem);min-width:9.5rem;padding:.5rem .9rem .6rem;font-size:.9rem;text-align:center}.visita .rolo{display:none}}
+@media(max-height:520px) and (orientation:landscape){.rolo{left:auto;right:var(--sr,1rem);translate:none;bottom:.7rem}.visita .rolo{display:none}}
+html:not(.aberta) .rolo,.sem3d .rolo{display:none}
 </style>
 </head>
 <body>
@@ -287,6 +293,7 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
       <div class="j-corpo" tabindex="-1"><ul id="j-l"></ul><div class="ideia" id="j-ideia" hidden><h2>O que o cliente pediu</h2><p></p></div></div>
       <div class="j-fim"><p class="j-tot"><span>Total</span><b id="j-t"></b></p><p class="j-est" id="j-est"></p><div class="acoes"><button class="bt" data-pdf>Baixar a ficha em PDF</button><button class="lk" data-logos>Baixar as logos</button></div></div></section>
 
+    <button class="rolo" id="rolo" data-tela="carro" hidden><span id="rolo-t">Role para desmontar</span><i aria-hidden="true"><b></b></i></button>
     <div class="vistas" role="group" aria-label="Ver o carro de">
       <button data-vista="livre" aria-pressed="true">Inteiro</button><button data-vista="portas" aria-pressed="false">Portas</button><button data-vista="capo" aria-pressed="false">Capô</button><button data-vista="traseira" aria-pressed="false">Traseira</button>
       <span class="zoom"><button data-zoom="1.18" aria-label="Afastar">−</button><button data-zoom=".84" aria-label="Aproximar">+</button></span>
@@ -372,6 +379,6 @@ html:not(.vivo) .com-vivo,.vivo .sem-vivo,.orc.feito .so-pede,.orc:not(.feito) .
   <h2 id="t-cred">Créditos</h2><h3>Site</h3><p>Desenvolvido por Acelera Conexões.</p><p><a href="https://www.instagram.com/aceleraconexoes/" rel="noopener" target="_blank">Instagram @aceleraconexoes</a></p><h3>Modelos 3D</h3><p>Adaptados e personalizados pelo desenvolvedor da Acelera Conexões.</p><details><summary>Autores originais e licenças</summary><p>Mercedes C300, <a href="https://sketchfab.com/3d-models/mercedes-benz-c63-amg-38eb721c70d34046a60ef7a8984024c5" rel="noopener" target="_blank">Mercedes Benz C63 AMG</a>, de LuizZed36; Mercedes-AMG GT S, <a href="https://sketchfab.com/3d-models/mercedes-amg-gtr-46a8e634d4b84611a606db4cefccddd0" rel="noopener" target="_blank">mercedes amg gtr</a>, de authorsdark. Licença <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, com alterações. Aerofólio: <a href="https://sketchfab.com/3d-models/none-d5ba2afc8faa496d95b64cb985b94a69" rel="noopener" target="_blank">Universal Spoiler 2</a>, de the 86 guy, mesma licença. Capacete: <a href="https://sketchfab.com/3d-models/f1-helmet-zhouguanyu-24-1124fa1f754645d7b9d54de84009d463" rel="noopener" target="_blank">F1 Helmet ZhouGuanyu 24</a>, de Miopass, mesma licença, com alterações. Chevrolet Camaro, <a href="https://sketchfab.com/3d-models/2010-chevrolet-camaro-ss-1cf6a645cb174c9b81e5c6544bbd40d2" rel="noopener" target="_blank">2010 Chevrolet Camaro SS</a>, e Honda Civic, 2018 Honda Civic Type R, de Ddiaz Design. Licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, com alterações.</p></details><h3>Pista</h3><p>O autódromo de Interlagos foi refeito a partir de mapas abertos.</p><details><summary>Fontes e licenças</summary><p>Traçado, prédios, lago e arquibancadas: © colaboradores do <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>, licença ODbL. Largura da pista: <a href="https://github.com/TUMFTM/racetrack-database" rel="noopener" target="_blank">racetrack-database</a>, da TUMFTM, licença LGPL-3.0. Relevo: missão SRTM, da NASA.</p></details>
 </dialog>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script id="app" src="a/app-138feb6e.js"></script>
+<script id="app" src="a/app-31e7a0f0.js"></script>
 </body>
 </html>
